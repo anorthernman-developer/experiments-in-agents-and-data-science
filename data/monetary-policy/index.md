@@ -2,7 +2,7 @@
 
 Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the Asset Purchase Facility.
 
-**90 items** across 7 content types.
+**91 items** across 7 content types.
 
 
 ## Bank Insights (6)
@@ -82,10 +82,11 @@ Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the As
 | 17 Sep 2026 | [Asset Purchase Facility: Gilt Sales – Market Notice 17 September 2026](news/2026-09-17-asset-purchase-facility-gilt-sales-market-notice-17-septembe-f37ac78d.md) | [boe](https://www.bankofengland.co.uk/markets/market-notices/2026/asset-purchase-facility-gilt-sales-market-notice-17-september-2026) |
 | 30 Jul 2026 | [Bank Rate maintained at 3.75% - July 2026 Monetary Policy Summary and Minutes](news/2026-07-30-bank-rate-maintained-at-3-75-july-2026-monetary-policy-summa-daa6d477.md) | [boe](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/july-2026) |
 
-## Publications (14)
+## Publications (15)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 27 Nov 2026 | [Government bond issuance surprises and the term structure of interest rates in the UK](publications/2026-11-27-government-bond-issuance-surprises-and-the-term-structure-of-f2c3326e.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk) |
 | 20 Nov 2026 | [When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness](publications/2026-11-20-when-vacancies-become-cheap-vacancy-posting-costs-and-equili-bcd4fecc.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness) |
 | 10 Nov 2026 | [Asset Purchase Facility Quarterly Report - 2026 Q3](publications/2026-11-10-asset-purchase-facility-quarterly-report-2026-q3-2be835a6.md) | [boe](https://www.bankofengland.co.uk/asset-purchase-facility/2026/2026-q3) |
 | 05 Nov 2026 | [Monetary Policy Report - November 2026](publications/2026-11-05-monetary-policy-report-november-2026-ed71925f.md) | [boe](https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026) |

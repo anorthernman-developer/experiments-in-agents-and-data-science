@@ -2,7 +2,7 @@
 
 RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation.
 
-**26 items** across 5 content types.
+**27 items** across 5 content types.
 
 
 ## Events (2)
@@ -28,10 +28,11 @@ RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation.
 | 08 Nov 2017 | [What is money?](knowledgebank/2017-11-08-what-is-money-43f12c6c.md) | [boe](https://www.bankofengland.co.uk/explainers/what-is-money) |
 | 26 May 2017 | [Why does money depend on trust?](knowledgebank/2017-05-25-why-does-money-depend-on-trust-27d6e461.md) | [boe](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust) |
 
-## News (4)
+## News (5)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 26 Nov 2026 | [Payments systems Memorandum of Understanding](news/2026-11-26-payments-systems-memorandum-of-understanding-d3ce94f0.md) | [boe](https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding) |
 | 13 Nov 2026 | [The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC](news/2026-11-13-the-bank-of-england-the-monetary-authority-of-singapore-and-0b2d3ec2.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release) |
 | 04 Nov 2026 | [Summary of the RTGS CHAPS Industry Forum - 13 October 2026](news/2026-11-04-summary-of-the-rtgs-chaps-industry-forum-13-october-2026-228dcaec.md) | [boe](https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026) |
 | 29 Oct 2026 | [Bank of England sets out approach to tokenised collateral in central clearing](news/2026-10-29-bank-of-england-sets-out-approach-to-tokenised-collateral-in-04c7c0f2.md) | [boe](https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing) |

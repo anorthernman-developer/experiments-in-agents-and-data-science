@@ -1,56 +1,47 @@
-# Bank of England: what's new, week to Monday 23 November 2026
+# Bank of England: what's new, week to Monday 30 November 2026
 
-Window: 16 Nov to 23 Nov 2026 (UK time). 25 items published in the window; 27 items newly added to the archive in the window; archive now holds 405 items.
+Window: 23 Nov to 30 Nov 2026 (UK time). 17 items published in the window; 15 items newly added to the archive in the window; archive now holds 420 items.
 
-**At a glance:** Research and Analysis 11, Prudential Regulation 6, Financial Stability 4, Monetary Policy 2, Markets and Operations 1, Economy and Society 1.
+**At a glance:** Prudential Regulation 6, Financial Stability 5, Statistics and Data 2, Monetary Policy 1, Payments and Digital Money 1, Markets and Operations 1, Economy and Society 1.
 
 
-## Monetary Policy (2)
+## Monetary Policy (1)
 
-- **Fri 20 Nov**: [When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness](https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness) _(Publications)_
-- **Thu 19 Nov**: [Minutes of the Market Participants Group meeting – 18 November 2026](https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026) _(News)_
+- **Fri 27 Nov**: [Government bond issuance surprises and the term structure of interest rates in the UK](https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk) _(Publications)_
 
-## Financial Stability (4)
+## Financial Stability (5)
 
+- **Thu 26 Nov**: [Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework](https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework) _(Publications)_
+- **Thu 26 Nov**: [Financial Stability Report - November 2026](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026) _(Publications)_
+- **Thu 26 Nov**: [Financial Policy Committee Record – November 2026](https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026) _(News)_
+- **Tue 24 Nov**: [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) _(News)_
 - **Mon 23 Nov**: [General insurance stress test highlights value of rehearsing crisis response and recovery](https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery) _(News)_
-- **Thu 19 Nov**: [Cyber resilience guidance consultation and AI and quantum effective practices](https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices) _(News)_
-- **Wed 18 Nov**: [Transparency and predictability: a foundation for future resilience − speech by Katharine Braddick](https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner) _(Speeches)_
-- **Mon 16 Nov**: [Ensuring the resilience of CCPs: near-final policy statement](https://www.bankofengland.co.uk/paper/2026/ps/ensuring-the-resilience-of-ccps-near-final-policy-statement) _(Publications)_
 
 ## Prudential Regulation (6)
 
+- **Fri 27 Nov**: [2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis) _(Prudential Regulation (PRA))_
+- **Fri 27 Nov**: [2026 Other Systemically Important Institutions (O-SIIs) buffer rates](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies) _(Prudential Regulation (PRA))_
+- **Wed 25 Nov**: [PS21/26 – Reforms to securitisation requirements](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/reforms-to-securitisation-requirements-policy-statement) _(Prudential Regulation (PRA))_
+- **Tue 24 Nov**: [Prudential Regulation Authority's statement on IFRS 18 and FINREP reporting](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/pra-statement-on-ifrs-18-and-finrep-reporting) _(Prudential Regulation (PRA))_
+- **Tue 24 Nov**: [DP3/26 – Critical third parties: regulatory fees and cost recovery](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/critical-third-parties-regulatory-fees-and-cost-recovery) _(Prudential Regulation (PRA))_
 - **Mon 23 Nov**: [Dynamic General Insurance Stress Test (DyGIST): 2026 results](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/dygist-2026) _(Prudential Regulation (PRA))_
-- **Thu 19 Nov**: [Effective practices: Cyber risk and resilience management relating to quantum computing](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing) _(Prudential Regulation (PRA))_
-- **Thu 19 Nov**: [Effective practices: Cyber risk and resilience management relating to artificial intelligence (AI)](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-artificial-intelligence) _(Prudential Regulation (PRA))_
-- **Thu 19 Nov**: [CP17/26 and GC26/9 – Cyber risk and resilience management](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/cyber-risk-and-resilience-management-consultation-paper) _(Prudential Regulation (PRA))_
-- **Wed 18 Nov**: [CP16/26 – Clarifying the Prudential Regulation Authority’s approach to the implementation of the O-SII buffer](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/clarifying-the-pra-approach-to-the-implementation-of-the-o-sii-buffer-consultation-paper) _(Prudential Regulation (PRA))_
-- **Tue 17 Nov**: [Eleventh edition of the Regulatory Initiatives Grid](https://www.bankofengland.co.uk/report/regulatory-initiatives-grid) _(Publications)_
+
+## Payments and Digital Money (1)
+
+- **Thu 26 Nov**: [Payments systems Memorandum of Understanding](https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding) _(News)_
 
 ## Markets and Operations (1)
 
-- **Thu 19 Nov**: [Bank of England Weekly Report 18 November 2026](https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026) _(Publications)_
+- **Thu 26 Nov**: [Bank of England Weekly Report 25 November 2026](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) _(Publications)_
 
-## Research and Analysis (11)
+## Statistics and Data (2)
 
-- **Mon 16 Nov**: [The impact of default waterfall positioning on pro-rata second skin-in-the-game requirements for central counterparties](https://www.bankofengland.co.uk/paper/2026/the-impact-of-default-waterfall-positioning-on-pro-rata-second-ssitg-requirements-for-ccp) _(Publications)_
-- **Mon 16 Nov**: [The Bank of England’s approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs: Policy statement](https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps-ps) _(Publications)_
-- **Mon 16 Nov**: [The Bank of England’s approach to rule permissions and waivers: Policy statement](https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-rule-permissions-and-waivers-ps) _(Publications)_
-- **Mon 16 Nov**: [Statement of policy: The Bank of England’s approach to rule permissions and waivers](https://www.bankofengland.co.uk/paper/2026/sop/statement-of-policy-the-boes-approach-to-rule-permissions-waivers) _(Publications)_
-- **Mon 16 Nov**: [Statement of Policy: The Bank of England's approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs](https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps) _(Publications)_
-- **Mon 16 Nov**: [Near-final supervisory statement on CCP margin](https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin) _(Publications)_
-- **Mon 16 Nov**: [Near-final statement of policy: The Bank of England’s approach to tiering non-UK CCPs](https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps) _(Publications)_
-- **Mon 16 Nov**: [Near-final statement of policy: The Bank of England’s approach to supervisory processes (model changes, recognition orders and variations of recognition orders) and margin permissions](https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-supervisory-processes-and-margin-permissions) _(Publications)_
-- **Mon 16 Nov**: [Near-final statement of policy: The Bank of England’s approach to comparable compliance permissions](https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-comparable-compliance) _(Publications)_
-- **Mon 16 Nov**: [Near-final Statement of Policy: The Bank of England’s approach to permissions in relation to CCP rules (disclosure, outsourcing and interoperability arrangements permissions)](https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules) _(Publications)_
-- **Mon 16 Nov**: [Huw Pill: Speech at the Institute of International Monetary Research, London, (to be released on early w/c 16 November 2026)](https://www.bankofengland.co.uk/speech/2026/november/huw-pill-speech-at-the-institute-of-international-monetary-research) _(Speeches)_
+- **Thu 26 Nov**: [Statistical Notice 2026/09 - Update to the classification of accounts guide](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) _(News)_
+- **Thu 26 Nov**: [Capital Issuance - October 2026](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/october-2026) _(Statistics)_
 
 ## Economy and Society (1)
 
-- **Wed 18 Nov**: [The UK’s regional growth: unlocking the economy’s full potential - speech by Andrew Bailey](https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-the-annual-institute-of-economic-development-conference-london) _(Speeches)_
-
-## Coming up (next four weeks)
-
-- **Wed 25 Nov 2026**: [Treasury Select Committee on the November Monetary Policy Report (2.15pm)](https://www.bankofengland.co.uk/events/2026/november/tsc-november-monetary-policy-report)
+- **Wed 25 Nov**: [Regulators implement growth-friendly securitisation reforms](https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms) _(News)_
 
 ---
 _Generated automatically by `scripts/build.py` from the public Bank of England RSS feeds. Unofficial; not affiliated with the Bank of England._

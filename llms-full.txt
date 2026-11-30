@@ -1,6 +1,6 @@
 # Bank of England RSS Taxonomy (Experiments in Agents and Data Science)
 
-> An unofficial, agent-maintained index of everything published through the Bank of England's public RSS feeds (news, speeches, publications, statistics, PRA publications, events, explainers and Bank Insights), organised into a subject taxonomy and refreshed weekly. 405 items; last updated 2026-11-23. Not affiliated with the Bank of England; all content and links belong to the Bank.
+> An unofficial, agent-maintained index of everything published through the Bank of England's public RSS feeds (news, speeches, publications, statistics, PRA publications, events, explainers and Bank Insights), organised into a subject taxonomy and refreshed weekly. 420 items; last updated 2026-11-30. Not affiliated with the Bank of England; all content and links belong to the Bank.
 
 Each entry links to the original page on bankofengland.co.uk. Themes are assigned by transparent keyword rules (see scripts/taxonomy.py). Machine-readable data: data/items.json and data/items.csv.
 
@@ -34,6 +34,15 @@ Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the As
 - Feeds: events
 
 A joint workshop bringing together academics and policymakers to discuss contemporary and future challenges in monetary policy and central banking. The event will showcase cutting-edge theoretical and empirical research and provide an opportunity for engagement between researchers and practitioners.
+
+### Government bond issuance surprises and the term structure of interest rates in the UK
+
+- URL: https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk
+- Published: 27 November 2026 14:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.
 
 ### Treasury Select Committee on the November Monetary Policy Report (2.15pm)
 
@@ -841,6 +850,42 @@ We have specific legal responsibilities for setting policy – for interest rate
 
 The FPC, systemic risk, stress testing, resolution and financial resilience.
 
+### Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework
+
+- URL: https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework
+- Published: 26 November 2026 10:30 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+The Financial Stability in Focus sets out the FPC’s view on specific topics related to financial stability.
+
+### Financial Stability Report - November 2026
+
+- URL: https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026
+- Published: 26 November 2026 10:30 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+The Financial Stability Report sets out our Financial Policy Committee's view on the stability of the UK financial system and what it is doing to remove or reduce any risks to it.
+
+### Financial Policy Committee Record – November 2026
+
+- URL: https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026
+- Published: 26 November 2026 10:30 (UK time)
+- Content type: News
+- Feeds: news
+
+Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.
+
+### Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee
+
+- URL: https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc
+- Published: 24 November 2026 16:00 (UK time)
+- Content type: News
+- Feeds: news
+
+Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.
+
 ### General insurance stress test highlights value of rehearsing crisis response and recovery
 
 - URL: https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery
@@ -1079,6 +1124,51 @@ There is more work to be done, but the global financial system is safe, simpler 
 ## Prudential Regulation
 
 PRA rules and supervision of banks, building societies, credit unions and insurers.
+
+### 2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis
+- Published: 27 November 2026 10:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+The PRA disclosure of UK headquartered G-SIIs for 2026
+
+### 2026 Other Systemically Important Institutions (O-SIIs) buffer rates
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies
+- Published: 27 November 2026 10:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+For ring-fenced banks, large domestic banks and large building societies
+
+### PS21/26 – Reforms to securitisation requirements
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/reforms-to-securitisation-requirements-policy-statement
+- Published: 25 November 2026 10:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+Policy statement 21/26
+
+### Prudential Regulation Authority's statement on IFRS 18 and FINREP reporting
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/pra-statement-on-ifrs-18-and-finrep-reporting
+- Published: 24 November 2026 10:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+Firms should continue using existing PRA FINREP templates, with IAS 1 or IFRS 18 information permitted during their first annual reporting period under IFRS 18. The PRA will consider changes to align reporting with IFRS 18 and, where possible, reduce reporting burden.
+
+### DP3/26 – Critical third parties: regulatory fees and cost recovery
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/critical-third-parties-regulatory-fees-and-cost-recovery
+- Published: 24 November 2026 09:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+Discussion paper 3/26
 
 ### Dynamic General Insurance Stress Test (DyGIST): 2026 results
 
@@ -1981,6 +2071,15 @@ Cyber-attacks are becoming more frequent and advanced. Here's what you need to k
 
 RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation.
 
+### Payments systems Memorandum of Understanding
+
+- URL: https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding
+- Published: 26 November 2026 15:00 (UK time)
+- Content type: News
+- Feeds: news
+
+Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK
+
 ### The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC
 
 - URL: https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release
@@ -2219,6 +2318,15 @@ In the past you could exchange banknotes for gold. Today the value of money come
 ## Markets and Operations
 
 Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekly Report.
+
+### Bank of England Weekly Report 25 November 2026
+
+- URL: https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026
+- Published: 26 November 2026 15:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.
 
 ### Bank of England Weekly Report 18 November 2026
 
@@ -2693,6 +2801,24 @@ We help the UK to manage the risks that climate change brings and we support its
 ## Statistics and Data
 
 Official statistics, surveys and data releases.
+
+### Statistical Notice 2026/09 - Update to the classification of accounts guide
+
+- URL: https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09
+- Published: 26 November 2026 12:33 (UK time)
+- Content type: News
+- Feeds: news
+
+Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder
+
+### Capital Issuance - October 2026
+
+- URL: https://www.bankofengland.co.uk/statistics/capital-issuance/2026/october-2026
+- Published: 26 November 2026 09:30 (UK time)
+- Content type: Statistics
+- Feeds: statistics
+
+The capital issuance statistics consist of non-government primary market issuance of bonds, commercial paper and equity, representing finance raised by UK resident entities.
 
 ### Money and Credit - September 2026
 
@@ -3360,6 +3486,15 @@ The wider economy, households, growth, diversity and outreach.
 - Feeds: events
 
 Call for papers
+
+### Regulators implement growth-friendly securitisation reforms
+
+- URL: https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms
+- Published: 25 November 2026 10:00 (UK time)
+- Content type: News
+- Feeds: news
+
+The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.
 
 ### Joint BIS, BoE, ECB and IMF 11th spillover conference: New forces and vulnerabilities in the global economy
 

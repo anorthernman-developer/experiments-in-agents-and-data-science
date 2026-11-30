@@ -2,13 +2,14 @@
 
 Official statistics, surveys and data releases.
 
-**30 items** across 3 content types.
+**32 items** across 3 content types.
 
 
-## News (2)
+## News (3)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 26 Nov 2026 | [Statistical Notice 2026/09 - Update to the classification of accounts guide](news/2026-11-26-statistical-notice-2026-09-update-to-the-classification-of-a-2c78caaa.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) |
 | 15 Sep 2026 | [Statistical Notice 2026/08 - Changes to the criteria for monthly form BT reporting](news/2026-09-15-statistical-notice-2026-08-changes-to-the-criteria-for-month-011fe8c0.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-08) |
 | 06 Aug 2026 | [Green notice 2026/02](news/2026-08-06-green-notice-2026-02-dbf9c330.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/green-notice-2026-02) |
 
@@ -19,10 +20,11 @@ Official statistics, surveys and data releases.
 | 08 Oct 2026 | [Credit Conditions Survey - 2026 Q3](publications/2026-10-08-credit-conditions-survey-2026-q3-1442d6ef.md) | [boe](https://www.bankofengland.co.uk/credit-conditions-survey/2026/2026-q3) |
 | 08 Oct 2026 | [Bank Liabilities Survey - 2026 Q3](publications/2026-10-08-bank-liabilities-survey-2026-q3-42d6a2fa.md) | [boe](https://www.bankofengland.co.uk/bank-liabilities-survey/2026/2026-q3) |
 
-## Statistics (26)
+## Statistics (27)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 26 Nov 2026 | [Capital Issuance - October 2026](statistics/2026-11-26-capital-issuance-october-2026-254c7cc1.md) | [boe](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/october-2026) |
 | 29 Oct 2026 | [Money and Credit - September 2026](statistics/2026-10-29-money-and-credit-september-2026-320330b7.md) | [boe](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/september-2026) |
 | 27 Oct 2026 | [Capital Issuance - September 2026](statistics/2026-10-27-capital-issuance-september-2026-07271785.md) | [boe](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/september-2026) |
 | 29 Sep 2026 | [Money and Credit - August 2026](statistics/2026-09-29-money-and-credit-august-2026-56d38a38.md) | [boe](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/august-2026) |

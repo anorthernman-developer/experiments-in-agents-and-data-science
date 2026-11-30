@@ -4,16 +4,16 @@ Folder layout: `data/<theme>/<content-type>/<date>-<slug>.md`.
 
 | Theme | Items | Description |
 |---|---|---|
-| [Monetary Policy](monetary-policy/index.md) | 90 | Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the Asset Purchase Facility. |
-| [Financial Stability](financial-stability/index.md) | 26 | The FPC, systemic risk, stress testing, resolution and financial resilience. |
-| [Prudential Regulation](prudential-regulation/index.md) | 89 | PRA rules and supervision of banks, building societies, credit unions and insurers. |
+| [Monetary Policy](monetary-policy/index.md) | 91 | Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the Asset Purchase Facility. |
+| [Financial Stability](financial-stability/index.md) | 30 | The FPC, systemic risk, stress testing, resolution and financial resilience. |
+| [Prudential Regulation](prudential-regulation/index.md) | 94 | PRA rules and supervision of banks, building societies, credit unions and insurers. |
 | [Technology and AI](technology-ai/index.md) | 10 | Artificial intelligence, cyber resilience, data and technology. |
-| [Payments and Digital Money](payments-digital-money/index.md) | 26 | RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation. |
-| [Markets and Operations](markets-operations/index.md) | 40 | Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekly Report. |
+| [Payments and Digital Money](payments-digital-money/index.md) | 27 | RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation. |
+| [Markets and Operations](markets-operations/index.md) | 41 | Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekly Report. |
 | [Banknotes](banknotes/index.md) | 8 | Banknotes, cash and the note circulation scheme. |
 | [Climate and Sustainability](climate-sustainability/index.md) | 3 | Climate-related financial risk and sustainability. |
-| [Statistics and Data](statistics-data/index.md) | 30 | Official statistics, surveys and data releases. |
+| [Statistics and Data](statistics-data/index.md) | 32 | Official statistics, surveys and data releases. |
 | [Research and Analysis](research-analysis/index.md) | 42 | Staff working papers, Bank Insights, technical papers and economic research. |
-| [Economy and Society](economy-society/index.md) | 17 | The wider economy, households, growth, diversity and outreach. |
+| [Economy and Society](economy-society/index.md) | 18 | The wider economy, households, growth, diversity and outreach. |
 | [Corporate and Governance](corporate-governance/index.md) | 15 | The Bank as an institution: Court, appointments, annual reports, careers and history. |
 | [General](general/index.md) | 9 | Items that do not match a more specific theme. |

@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 26 Nov 2026 | [Capital Issuance - October 2026](2026-11-26-capital-issuance-october-2026-254c7cc1.md) | [boe](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/october-2026) |
 | 29 Oct 2026 | [Money and Credit - September 2026](2026-10-29-money-and-credit-september-2026-320330b7.md) | [boe](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/september-2026) |
 | 27 Oct 2026 | [Capital Issuance - September 2026](2026-10-27-capital-issuance-september-2026-07271785.md) | [boe](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/september-2026) |
 | 29 Sep 2026 | [Money and Credit - August 2026](2026-09-29-money-and-credit-august-2026-56d38a38.md) | [boe](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/august-2026) |
