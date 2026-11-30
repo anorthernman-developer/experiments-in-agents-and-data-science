@@ -2,13 +2,14 @@
 
 The Bank as an institution: Court, appointments, annual reports, careers and history.
 
-**15 items** across 4 content types.
+**16 items** across 4 content types.
 
 
-## Events (3)
+## Events (4)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 30 Nov 2026 | [Treasury Select Committee on the Work of the Prudential Regulation Authority](events/2026-11-30-treasury-select-committee-on-the-work-of-the-prudential-regu-984b61b9.md) | [boe](https://www.bankofengland.co.uk/events/2026/december/tsc-hearing) |
 | 02 Jun 2026 | [Oral evidence to the Lords Economic Affairs Committee](events/2026-06-02-oral-evidence-to-the-lords-economic-affairs-committee-68b6471c.md) | [boe](https://www.bankofengland.co.uk/events/2026/june/oral-evidence-to-the-lords-economic-affairs-committee) |
 | 15 Apr 2026 | [Treasury Select Committee pre commencement hearing](events/2026-04-15-treasury-select-committee-pre-commencement-hearing-aaab3bec.md) | [boe](https://www.bankofengland.co.uk/events/2026/april/tsc-pre-commencement-hearing) |
 | 02 Mar 2026 | [Public Accounts Committee hearing ‘The Bank of England’s real-time gross settlement renewal programme’ (3.30pm)](events/2026-03-02-public-accounts-committee-hearing-the-bank-of-england-s-real-3f4f6e62.md) | [boe](https://www.bankofengland.co.uk/events/2026/march/pac-hearing-boe-real-gross-settlement-renewal-programme) |

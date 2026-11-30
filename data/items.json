@@ -1,7 +1,7 @@
 {
   "generated": "2026-11-30",
   "source": "https://www.bankofengland.co.uk/rss",
-  "count": 420,
+  "count": 430,
   "items": [
     {
       "id": "9801e202-2fdf-4e0b-b570-2693513142a1",
@@ -34,6 +34,86 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-30",
       "path": "data/monetary-policy/events/2027-02-17-challenges-to-monetary-policy-university-of-leeds-and-bank-o-179bc04e.md"
+    },
+    {
+      "id": "984b61b9-6952-4381-b7fa-866324c1a608",
+      "title": "Treasury Select Committee on the Work of the Prudential Regulation Authority",
+      "link": "https://www.bankofengland.co.uk/events/2026/december/tsc-hearing",
+      "description": "Witnesses: Katharine Braddick, John Taylor, Niamh Moloney and Charlotte Gerken",
+      "published": "2026-11-30T15:32:23Z",
+      "theme": "corporate-governance",
+      "content_type": "events",
+      "feeds": [
+        "events"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/corporate-governance/events/2026-11-30-treasury-select-committee-on-the-work-of-the-prudential-regu-984b61b9.md"
+    },
+    {
+      "id": "a04e7ee4-5ae7-4898-804f-979466a28aab",
+      "title": "Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar",
+      "link": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
+      "description": "Given at the ICMA Secondary Market Forum, London",
+      "published": "2026-11-30T10:15:00Z",
+      "theme": "markets-operations",
+      "content_type": "speeches",
+      "feeds": [
+        "speeches"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/markets-operations/speeches/2026-11-30-money-markets-matter-a-bond-market-perspective-speech-by-mat-a04e7ee4.md"
+    },
+    {
+      "id": "4ba122eb-cff7-4e71-9758-787d44ef624e",
+      "title": "Money and Credit - October 2026",
+      "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026",
+      "description": "Our monthly Money and Credit statistical release is made up of three parts: broad money and credit, lending to individual and lending to businesses.",
+      "published": "2026-11-30T09:30:00Z",
+      "theme": "statistics-data",
+      "content_type": "statistics",
+      "feeds": [
+        "statistics"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/statistics-data/statistics/2026-11-30-money-and-credit-october-2026-4ba122eb.md"
+    },
+    {
+      "id": "de1aa475-eb50-46df-b51f-13166ee2459d",
+      "title": "Effective interest rates - October 2026",
+      "link": "https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/october-2026",
+      "description": "This statistical release contains average interest rates across deposit or loan accounts with UK banks and building societies, calculated using data on rates and balances.",
+      "published": "2026-11-30T09:30:00Z",
+      "theme": "monetary-policy",
+      "content_type": "statistics",
+      "feeds": [
+        "statistics"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/monetary-policy/statistics/2026-11-30-effective-interest-rates-october-2026-de1aa475.md"
+    },
+    {
+      "id": "65964ce4-2307-44c9-85a0-cc892fe25820",
+      "title": "Bank of England statement: Bank Sepah International Plc",
+      "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+      "description": "Statement from the Bank of England on Bank Sepah International Plc",
+      "published": "2026-11-30T09:30:00Z",
+      "theme": "general",
+      "content_type": "news",
+      "feeds": [
+        "news"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/general/news/2026-11-30-bank-of-england-statement-bank-sepah-international-plc-65964ce4.md"
     },
     {
       "id": "f2c3326e-ba89-4514-a1b7-dbc9367934f2",
@@ -116,6 +196,38 @@
       "path": "data/markets-operations/publications/2026-11-26-bank-of-england-weekly-report-25-november-2026-816a7258.md"
     },
     {
+      "id": "dcec2d63-2847-4ffc-924b-bfc0f1c72594",
+      "title": "Bank of England Weekly Report 25 November 2026",
+      "link": "https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026",
+      "description": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+      "published": "2026-11-26T15:00:00Z",
+      "theme": "markets-operations",
+      "content_type": "publications",
+      "feeds": [
+        "publications"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/markets-operations/publications/2026-11-26-bank-of-england-weekly-report-25-november-2026-dcec2d63.md"
+    },
+    {
+      "id": "68202ad9-d8e5-4f4b-8956-27710125ab29",
+      "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
+      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
+      "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "published": "2026-11-26T12:49:47Z",
+      "theme": "statistics-data",
+      "content_type": "news",
+      "feeds": [
+        "news"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/statistics-data/news/2026-11-26-statistical-notice-2026-09-update-to-the-classification-of-a-68202ad9.md"
+    },
+    {
       "id": "2c78caaa-a35e-4cf4-a5df-f73dc29ca4c9",
       "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
       "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
@@ -146,6 +258,22 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "path": "data/financial-stability/publications/2026-11-26-financial-stability-in-focus-outcomes-of-the-fpc-s-review-of-0c5310ae.md"
+    },
+    {
+      "id": "18bd811c-1946-40a6-a738-8ac751cde3f6",
+      "title": "Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework",
+      "link": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
+      "description": "The Financial Stability in Focus sets out the FPC’s view on specific topics related to financial stability.",
+      "published": "2026-11-26T10:30:00Z",
+      "theme": "financial-stability",
+      "content_type": "publications",
+      "feeds": [
+        "publications"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/financial-stability/publications/2026-11-26-financial-stability-in-focus-outcomes-of-the-fpc-s-review-of-18bd811c.md"
     },
     {
       "id": "0d7ae8fd-dc97-48f2-aae3-b3b17dd83b06",
@@ -228,6 +356,22 @@
       "path": "data/economy-society/news/2026-11-25-regulators-implement-growth-friendly-securitisation-reforms-18fe1a3b.md"
     },
     {
+      "id": "70d5f130-0b97-4f69-8206-dc5d517c1c07",
+      "title": "Regulators implement growth-friendly securitisation reforms",
+      "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+      "description": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
+      "published": "2026-11-25T10:00:00Z",
+      "theme": "economy-society",
+      "content_type": "news",
+      "feeds": [
+        "news"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/economy-society/news/2026-11-25-regulators-implement-growth-friendly-securitisation-reforms-70d5f130.md"
+    },
+    {
       "id": "d44f526c-1506-4765-9b37-53ad78ab5d3b",
       "title": "PS21/26 – Reforms to securitisation requirements",
       "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/reforms-to-securitisation-requirements-policy-statement",
@@ -258,6 +402,22 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "path": "data/financial-stability/news/2026-11-24-daniel-e-pinto-appointed-to-the-bank-of-england-s-financial-c7150787.md"
+    },
+    {
+      "id": "7b095f26-c630-4604-90bd-7f0108f49321",
+      "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
+      "link": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
+      "description": "Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.",
+      "published": "2026-11-24T16:00:00Z",
+      "theme": "financial-stability",
+      "content_type": "news",
+      "feeds": [
+        "news"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "path": "data/financial-stability/news/2026-11-24-daniel-e-pinto-appointed-to-the-bank-of-england-s-financial-7b095f26.md"
     },
     {
       "id": "1d2b0cbf-7be1-4509-8ed3-83ad8d8a46d1",
@@ -502,7 +662,7 @@
     {
       "id": "c6afc131-3beb-483e-9266-6660ef4969ae",
       "title": "Eleventh edition of the Regulatory Initiatives Grid",
-      "link": "https://www.bankofengland.co.uk/report/regulatory-initiatives-grid",
+      "link": "https://www.bankofengland.co.uk/report/tenth-edition-of-the-regulatory-initiatives-grid",
       "description": "Eleventh edition of the Grid published by the Financial Services Regulatory Initiatives Forum",
       "published": "2026-11-17T07:00:00Z",
       "theme": "prudential-regulation",
@@ -566,7 +726,7 @@
     {
       "id": "5615e248-55d7-4215-8e3c-129a3afb0a07",
       "title": "The Bank of England’s approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs: Policy statement",
-      "link": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps-ps",
+      "link": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
       "description": "Policy statement",
       "published": "2026-11-16T11:00:00Z",
       "theme": "research-analysis",
@@ -582,7 +742,7 @@
     {
       "id": "914239ab-0380-473c-b713-5c7a0ecb0fff",
       "title": "The Bank of England’s approach to rule permissions and waivers: Policy statement",
-      "link": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-rule-permissions-and-waivers-ps",
+      "link": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-rule-permissions-and-waivers",
       "description": "Policy statement",
       "published": "2026-11-16T11:00:00Z",
       "theme": "research-analysis",
@@ -598,7 +758,7 @@
     {
       "id": "51c8d96f-3675-4685-9d67-c39ab9489a16",
       "title": "Statement of policy: The Bank of England’s approach to rule permissions and waivers",
-      "link": "https://www.bankofengland.co.uk/paper/2026/sop/statement-of-policy-the-boes-approach-to-rule-permissions-waivers",
+      "link": "https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-rule-permissions-and-waivers",
       "description": "Statement of policy",
       "published": "2026-11-16T11:00:00Z",
       "theme": "research-analysis",
@@ -614,7 +774,7 @@
     {
       "id": "6c89924f-e4e8-480f-9ef7-02f362d40cee",
       "title": "Statement of Policy: The Bank of England's approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs",
-      "link": "https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
+      "link": "https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
       "description": "Statement of policy",
       "published": "2026-11-16T11:00:00Z",
       "theme": "research-analysis",
@@ -626,38 +786,6 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-30",
       "path": "data/research-analysis/publications/2026-11-16-statement-of-policy-the-bank-of-england-s-approach-to-using-6c89924f.md"
-    },
-    {
-      "id": "71083d3a-a6e1-44e4-8df0-50a1a0b9a58f",
-      "title": "Near-final supervisory statement on CCP margin",
-      "link": "https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin",
-      "description": "Near-final supervisory statement",
-      "published": "2026-11-16T11:00:00Z",
-      "theme": "research-analysis",
-      "content_type": "publications",
-      "feeds": [
-        "publications"
-      ],
-      "rss_categories": [],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30",
-      "path": "data/research-analysis/publications/2026-11-16-near-final-supervisory-statement-on-ccp-margin-71083d3a.md"
-    },
-    {
-      "id": "c5e17d75-c27b-4ccf-baf0-c07f49737023",
-      "title": "Near-final statement of policy: The Bank of England’s approach to tiering non-UK CCPs",
-      "link": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps",
-      "description": "Near-final statement of policy",
-      "published": "2026-11-16T11:00:00Z",
-      "theme": "research-analysis",
-      "content_type": "publications",
-      "feeds": [
-        "publications"
-      ],
-      "rss_categories": [],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30",
-      "path": "data/research-analysis/publications/2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approac-c5e17d75.md"
     },
     {
       "id": "fd97e59e-2290-4d67-9fdb-bbfd895a98b2",
@@ -690,6 +818,38 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-30",
       "path": "data/research-analysis/publications/2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approac-0a8b20e0.md"
+    },
+    {
+      "id": "71083d3a-a6e1-44e4-8df0-50a1a0b9a58f",
+      "title": "Near-final Supervisory statement on CCP margin",
+      "link": "https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin",
+      "description": "Near-final supervisory statement",
+      "published": "2026-11-16T11:00:00Z",
+      "theme": "research-analysis",
+      "content_type": "publications",
+      "feeds": [
+        "publications"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
+      "path": "data/research-analysis/publications/2026-11-16-near-final-supervisory-statement-on-ccp-margin-71083d3a.md"
+    },
+    {
+      "id": "c5e17d75-c27b-4ccf-baf0-c07f49737023",
+      "title": "Near-final Statement of policy: The Bank of England’s approach to tiering non-UK CCPs",
+      "link": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps",
+      "description": "Near-final statement of policy",
+      "published": "2026-11-16T11:00:00Z",
+      "theme": "research-analysis",
+      "content_type": "publications",
+      "feeds": [
+        "publications"
+      ],
+      "rss_categories": [],
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
+      "path": "data/research-analysis/publications/2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approac-c5e17d75.md"
     },
     {
       "id": "a5eb648f-d168-4daa-af41-2b242bc19db6",
@@ -2006,7 +2166,7 @@
     {
       "id": "25b68cdc-f707-4f26-b033-c833a896b6f2",
       "title": "Consolidated balance sheet - 30 June 2025",
-      "link": "https://www.bankofengland.co.uk/weekly-report/2025/consolidated-balance-sheet-30-june-2025",
+      "link": "https://www.bankofengland.co.uk/weekly-report/2025/consolidated-balance-sheet-30-june-2025-2",
       "description": "We publish our balance sheet once a quarter. It contains consolidated data on our assets and liabilities for five quarters earlier.",
       "published": "2026-10-06T13:00:00Z",
       "theme": "markets-operations",
@@ -2518,7 +2678,7 @@
     {
       "id": "c2259e53-c7db-4fb6-83ae-8e85b4424171",
       "title": "Who finances UK business?",
-      "link": "https://www.bankofengland.co.uk/bank-insights/2026/who-finances-uk-business",
+      "link": "https://www.bankofengland.co.uk/bank-insights/2026/financing-growth-how-the-uks-business-finance-system-has-evolved",
       "description": "A more resilient and diverse financial system is giving UK businesses a broader range of funding options.",
       "published": "2026-09-24T11:00:00Z",
       "theme": "research-analysis",

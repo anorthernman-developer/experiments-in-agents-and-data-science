@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 30 Nov 2026 | [Effective interest rates - October 2026](2026-11-30-effective-interest-rates-october-2026-de1aa475.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/october-2026) |
 | 29 Oct 2026 | [Effective interest rates - September 2026](2026-10-29-effective-interest-rates-september-2026-507be1e9.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/september-2026) |
 | 29 Sep 2026 | [Effective interest rates - August 2026](2026-09-29-effective-interest-rates-august-2026-8a7c0f63.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/august-2026) |
 | 01 Sep 2026 | [Effective interest rates - July 2026](2026-09-01-effective-interest-rates-july-2026-565f2b0a.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/july-2026) |

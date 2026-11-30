@@ -2,7 +2,7 @@
 
 Items that do not match a more specific theme.
 
-**9 items** across 2 content types.
+**10 items** across 3 content types.
 
 
 ## Events (2)
@@ -11,6 +11,12 @@ Items that do not match a more specific theme.
 |---|---|---|
 | 30 Dec 2021 | [Community forums in 2020-2021](events/2021-12-30-community-forums-in-2020-2021-492e4def.md) | [boe](https://www.bankofengland.co.uk/events/2021/december/community-forums-in-2020-2021) |
 | 29 Jun 2021 | [Webinar to discuss “Options for greening the Bank of England’s Corporate Bond Purchase Scheme”](events/2021-06-29-webinar-to-discuss-options-for-greening-the-bank-of-england-c1d0d52c.md) | [boe](https://www.bankofengland.co.uk/events/2021/june/webinar-to-discuss-options-for-greening-the-bank-of-englands-corporate-bond-purchase-scheme) |
+
+## News (1)
+
+| Date (UK) | Title | Source |
+|---|---|---|
+| 30 Nov 2026 | [Bank of England statement: Bank Sepah International Plc](news/2026-11-30-bank-of-england-statement-bank-sepah-international-plc-65964ce4.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc) |
 
 ## Speeches (7)
 

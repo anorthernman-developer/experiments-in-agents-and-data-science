@@ -2,7 +2,7 @@
 
 The FPC, systemic risk, stress testing, resolution and financial resilience.
 
-**30 items** across 6 content types.
+**32 items** across 6 content types.
 
 
 ## Bank Insights (6)
@@ -31,22 +31,24 @@ The FPC, systemic risk, stress testing, resolution and financial resilience.
 | 15 Nov 2017 | [Climate change: what are the risks to financial stability?](knowledgebank/2017-11-15-climate-change-what-are-the-risks-to-financial-stability-d4285a2f.md) | [boe](https://www.bankofengland.co.uk/explainers/climate-change-what-are-the-risks-to-financial-stability) |
 | 08 Sep 2017 | [Is the global financial system any safer than before?](knowledgebank/2017-09-07-is-the-global-financial-system-any-safer-than-before-68cff365.md) | [boe](https://www.bankofengland.co.uk/explainers/is-the-global-financial-system-any-safer-than-before) |
 
-## News (6)
+## News (7)
 
 | Date (UK) | Title | Source |
 |---|---|---|
 | 26 Nov 2026 | [Financial Policy Committee Record – November 2026](news/2026-11-26-financial-policy-committee-record-november-2026-6e0c02cb.md) | [boe](https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026) |
 | 24 Nov 2026 | [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](news/2026-11-24-daniel-e-pinto-appointed-to-the-bank-of-england-s-financial-c7150787.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) |
+| 24 Nov 2026 | [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](news/2026-11-24-daniel-e-pinto-appointed-to-the-bank-of-england-s-financial-7b095f26.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) |
 | 23 Nov 2026 | [General insurance stress test highlights value of rehearsing crisis response and recovery](news/2026-11-23-general-insurance-stress-test-highlights-value-of-rehearsing-5a4380aa.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery) |
 | 19 Nov 2026 | [Cyber resilience guidance consultation and AI and quantum effective practices](news/2026-11-19-cyber-resilience-guidance-consultation-and-ai-and-quantum-ef-459f2d6e.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices) |
 | 09 Oct 2026 | [CMORG holds sector-wide cloud outage simulation exercise](news/2026-10-09-cmorg-holds-sector-wide-cloud-outage-simulation-exercise-95a84b00.md) | [boe](https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise) |
 | 30 Sep 2026 | [Financial Policy Committee Record – September 2026](news/2026-09-30-financial-policy-committee-record-september-2026-e58b9a74.md) | [boe](https://www.bankofengland.co.uk/financial-policy-committee-record/2026/september-2026) |
 
-## Publications (5)
+## Publications (6)
 
 | Date (UK) | Title | Source |
 |---|---|---|
 | 26 Nov 2026 | [Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework](publications/2026-11-26-financial-stability-in-focus-outcomes-of-the-fpc-s-review-of-0c5310ae.md) | [boe](https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework) |
+| 26 Nov 2026 | [Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework](publications/2026-11-26-financial-stability-in-focus-outcomes-of-the-fpc-s-review-of-18bd811c.md) | [boe](https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework) |
 | 26 Nov 2026 | [Financial Stability Report - November 2026](publications/2026-11-26-financial-stability-report-november-2026-0d7ae8fd.md) | [boe](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026) |
 | 16 Nov 2026 | [Ensuring the resilience of CCPs: near-final policy statement](publications/2026-11-16-ensuring-the-resilience-of-ccps-near-final-policy-statement-3b534f49.md) | [boe](https://www.bankofengland.co.uk/paper/2026/ps/ensuring-the-resilience-of-ccps-near-final-policy-statement) |
 | 23 Oct 2026 | [Lighting the shadows: central bank policy transmission through banks and non-banks](publications/2026-10-23-lighting-the-shadows-central-bank-policy-transmission-throug-947bb1ea.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/lighting-the-shadows-central-bank-policy-transmission-through-banks-and-non-banks) |

@@ -2,7 +2,7 @@
 
 Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the Asset Purchase Facility.
 
-**91 items** across 7 content types.
+**92 items** across 7 content types.
 
 
 ## Bank Insights (6)
@@ -118,10 +118,11 @@ Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the As
 | 29 May 2026 | [Remaining anchored: Monetary Policy in an unpredictable world - speech by Andrew Bailey](speeches/2026-05-29-remaining-anchored-monetary-policy-in-an-unpredictable-world-ebd2a70c.md) | [boe](https://www.bankofengland.co.uk/speech/2026/may/andrew-bailey-speech-at-the-reykjavik-2026-economic-conference) |
 | 13 May 2026 | [Old exposures, new actors: implications for monetary policy of the UK’s external imbalances − speech by Catherine L. Mann](speeches/2026-05-13-old-exposures-new-actors-implications-for-monetary-policy-of-76d2dbad.md) | [boe](https://www.bankofengland.co.uk/speech/2026/may/catherine-l-mann-speech-at-the-london-school-of-economics) |
 
-## Statistics (8)
+## Statistics (9)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 30 Nov 2026 | [Effective interest rates - October 2026](statistics/2026-11-30-effective-interest-rates-october-2026-de1aa475.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/october-2026) |
 | 29 Oct 2026 | [Effective interest rates - September 2026](statistics/2026-10-29-effective-interest-rates-september-2026-507be1e9.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/september-2026) |
 | 29 Sep 2026 | [Effective interest rates - August 2026](statistics/2026-09-29-effective-interest-rates-august-2026-8a7c0f63.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/august-2026) |
 | 01 Sep 2026 | [Effective interest rates - July 2026](statistics/2026-09-01-effective-interest-rates-july-2026-565f2b0a.md) | [boe](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/july-2026) |

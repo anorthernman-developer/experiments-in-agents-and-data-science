@@ -3,6 +3,7 @@
 | Date (UK) | Title | Source |
 |---|---|---|
 | 26 Nov 2026 | [Bank of England Weekly Report 25 November 2026](2026-11-26-bank-of-england-weekly-report-25-november-2026-816a7258.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) |
+| 26 Nov 2026 | [Bank of England Weekly Report 25 November 2026](2026-11-26-bank-of-england-weekly-report-25-november-2026-dcec2d63.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) |
 | 19 Nov 2026 | [Bank of England Weekly Report 18 November 2026](2026-11-19-bank-of-england-weekly-report-18-november-2026-520c4cca.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026) |
 | 12 Nov 2026 | [Bank of England Weekly Report 11 November 2026](2026-11-12-bank-of-england-weekly-report-11-november-2026-ed612e11.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/11-november-2026) |
 | 06 Nov 2026 | [Price efficiency in securities lending](2026-11-06-price-efficiency-in-securities-lending-38331257.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/price-efficiency-in-securities-lending) |
@@ -13,7 +14,7 @@
 | 22 Oct 2026 | [Bank of England Weekly Report 21 October 2026](2026-10-22-bank-of-england-weekly-report-21-october-2026-ecd38b71.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/21-october-2026) |
 | 15 Oct 2026 | [Bank of England Weekly Report 14 October 2026](2026-10-15-bank-of-england-weekly-report-14-october-2026-5f4d4e08.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/14-october-2026) |
 | 08 Oct 2026 | [Bank of England Weekly Report 7 October 2026](2026-10-08-bank-of-england-weekly-report-7-october-2026-f0c10e2c.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/7-october-2026) |
-| 06 Oct 2026 | [Consolidated balance sheet - 30 June 2025](2026-10-06-consolidated-balance-sheet-30-june-2025-25b68cdc.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2025/consolidated-balance-sheet-30-june-2025) |
+| 06 Oct 2026 | [Consolidated balance sheet - 30 June 2025](2026-10-06-consolidated-balance-sheet-30-june-2025-25b68cdc.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2025/consolidated-balance-sheet-30-june-2025-2) |
 | 01 Oct 2026 | [Bank of England Weekly Report 30 September 2026](2026-10-01-bank-of-england-weekly-report-30-september-2026-2b40b580.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/30-september-2026) |
 | 24 Sep 2026 | [Bank of England Weekly Report 23 September 2026](2026-09-24-bank-of-england-weekly-report-23-september-2026-367021ab.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/23-september-2026) |
 | 18 Sep 2026 | [Market Participants Survey results – September 2026](2026-09-18-market-participants-survey-results-september-2026-1bb65070.md) | [boe](https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-september-2026) |
