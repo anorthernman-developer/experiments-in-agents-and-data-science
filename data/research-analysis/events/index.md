@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 17 May 2027 | [ECONDAT 2027 spring meeting: Economics with nontraditional data and analytical tools](2027-05-17-econdat-2027-spring-meeting-economics-with-nontraditional-da-c0b9b93e.md) | [boe](https://www.bankofengland.co.uk/events/2027/may/econdat-spring-2027-economics-with-nontraditional-data-and-analytical-tools) |
 | 13 Nov 2026 | [Workshop on Behavioural Macroeconomics and Finance](2026-11-13-workshop-on-behavioural-macroeconomics-and-finance-34d72faa.md) | [boe](https://www.bankofengland.co.uk/events/2026/november/2nd-boe-lse-workshop-on-behavioural-macro-and-finance) |
 | 13 Nov 2026 | [12th BdF-BoE-BdI International Macroeconomics Workshop](2026-11-13-12th-bdf-boe-bdi-international-macroeconomics-workshop-515c3a50.md) | [boe](https://www.bankofengland.co.uk/events/2026/november/international-macroeconomics-workshop) |
 | 30 Oct 2026 | [Bank of England conference on growth: Long-term capital and high-growth firms](2026-10-30-bank-of-england-conference-on-growth-long-term-capital-and-h-315cf92d.md) | [boe](https://www.bankofengland.co.uk/events/2026/october/call-for-papers-boe-growth-workshop) |

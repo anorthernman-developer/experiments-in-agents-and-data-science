@@ -4,7 +4,7 @@
 |---|---|---|
 | 01 Oct 2026 | [Examining bank lending to high-growth firms](2026-10-01-examining-bank-lending-to-high-growth-firms-2c2a6d9f.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/examining-bank-lending-to-high-growth-firms) |
 | 29 Sep 2026 | [Who benefits when banks go digital?](2026-09-29-who-benefits-when-banks-go-digital-41bdbe58.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/who-benefits-when-banks-go-digital) |
-| 24 Sep 2026 | [Who finances UK business?](2026-09-24-who-finances-uk-business-c2259e53.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/financing-growth-how-the-uks-business-finance-system-has-evolved) |
+| 24 Sep 2026 | [Who finances UK business?](2026-09-24-who-finances-uk-business-c2259e53.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/who-finances-uk-business) |
 | 23 Sep 2026 | [Banking services for central bank customers](2026-09-23-banking-services-for-central-bank-customers-c12ad199.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/banking-services-for-central-bank-customers) |
 | 16 Jul 2026 | [Making scenarios add up: spanning risks with scenario synthesis](2026-07-16-making-scenarios-add-up-spanning-risks-with-scenario-synthes-98e9c771.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/making-scenarios-add-up-spanning-risks-with-scenario-synthesis) |
 | 19 Jun 2026 | [What drives differences in commercial banks’ product level returns?](2026-06-19-what-drives-differences-in-commercial-banks-product-level-re-0e50503f.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/what-drives-differences-in-commercial-banks-product-level-returns) |

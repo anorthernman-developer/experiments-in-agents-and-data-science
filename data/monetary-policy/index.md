@@ -2,7 +2,7 @@
 
 Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the Asset Purchase Facility.
 
-**92 items** across 7 content types.
+**95 items** across 7 content types.
 
 
 ## Bank Insights (6)
@@ -16,11 +16,12 @@ Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the As
 | 07 Apr 2026 | [This time it's personal: the rise of dynamic, personalised pricing and what it means for inflation](bank-insights/2026-04-07-this-time-it-s-personal-the-rise-of-dynamic-personalised-pri-37fe59f0.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/this-time-its-personal-the-rise-of-dynamic-personalised-pricing-and-what-it-means-for-inflation) |
 | 23 Jan 2026 | [What were the drivers of UK long-term interest rates in 2025?](bank-insights/2026-01-23-what-were-the-drivers-of-uk-long-term-interest-rates-in-2025-6bd1ca75.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/what-were-the-drivers-of-uk-long-term-interest-rates-in-2025) |
 
-## Events (30)
+## Events (31)
 
 | Date (UK) | Title | Source |
 |---|---|---|
 | 17 Feb 2027 | [Challenges to Monetary Policy: University of Leeds and Bank of England Workshop](events/2027-02-17-challenges-to-monetary-policy-university-of-leeds-and-bank-o-179bc04e.md) | [boe](https://www.bankofengland.co.uk/events/2027/february/challenges-to-monetary-policy-university-of-leeds-and-boe-workshop) |
+| 07 Dec 2026 | [Bank of England to hear the views of people in Derbyshire about the cost of living](events/2026-12-07-bank-of-england-to-hear-the-views-of-people-in-derbyshire-ab-b74bd40f.md) | [boe](https://www.bankofengland.co.uk/events/2027/february/boe-to-hear-views-of-people-in-derbyshire-about-the-cost-of-living) |
 | 25 Nov 2026 | [Treasury Select Committee on the November Monetary Policy Report (2.15pm)](events/2026-11-25-treasury-select-committee-on-the-november-monetary-policy-re-7a7cd851.md) | [boe](https://www.bankofengland.co.uk/events/2026/november/tsc-november-monetary-policy-report) |
 | 16 Nov 2026 | [Bank of England to hear the views of people in Northern Ireland about the cost of living](events/2026-11-16-bank-of-england-to-hear-the-views-of-people-in-northern-irel-f78f5c8f.md) | [boe](https://www.bankofengland.co.uk/events/2026/november/boe-to-hear-views-of-people-in-belfast-about-the-cost-of-living) |
 | 16 Nov 2026 | [Bank of England to hear the views of the people in Bristol about the cost of living](events/2026-11-16-bank-of-england-to-hear-the-views-of-the-people-in-bristol-a-9b30ac4e.md) | [boe](https://www.bankofengland.co.uk/events/2026/november/boe-to-hear-views-of-people-in-bristol-about-the-cost-of-living) |
@@ -82,10 +83,12 @@ Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the As
 | 17 Sep 2026 | [Asset Purchase Facility: Gilt Sales – Market Notice 17 September 2026](news/2026-09-17-asset-purchase-facility-gilt-sales-market-notice-17-septembe-f37ac78d.md) | [boe](https://www.bankofengland.co.uk/markets/market-notices/2026/asset-purchase-facility-gilt-sales-market-notice-17-september-2026) |
 | 30 Jul 2026 | [Bank Rate maintained at 3.75% - July 2026 Monetary Policy Summary and Minutes](news/2026-07-30-bank-rate-maintained-at-3-75-july-2026-monetary-policy-summa-daa6d477.md) | [boe](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/july-2026) |
 
-## Publications (15)
+## Publications (17)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 04 Dec 2026 | [Dire straits: maritime oil supply shocks and inflation](publications/2026-12-04-dire-straits-maritime-oil-supply-shocks-and-inflation-c06c9d1c.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation) |
+| 04 Dec 2026 | [Monthly Decision Maker Panel data - November 2026](publications/2026-12-04-monthly-decision-maker-panel-data-november-2026-f7541960.md) | [boe](https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026) |
 | 27 Nov 2026 | [Government bond issuance surprises and the term structure of interest rates in the UK](publications/2026-11-27-government-bond-issuance-surprises-and-the-term-structure-of-f2c3326e.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk) |
 | 20 Nov 2026 | [When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness](publications/2026-11-20-when-vacancies-become-cheap-vacancy-posting-costs-and-equili-bcd4fecc.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness) |
 | 10 Nov 2026 | [Asset Purchase Facility Quarterly Report - 2026 Q3](publications/2026-11-10-asset-purchase-facility-quarterly-report-2026-q3-2be835a6.md) | [boe](https://www.bankofengland.co.uk/asset-purchase-facility/2026/2026-q3) |

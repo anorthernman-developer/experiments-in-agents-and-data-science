@@ -2,7 +2,7 @@
 
 RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation.
 
-**27 items** across 5 content types.
+**30 items** across 5 content types.
 
 
 ## Events (2)
@@ -28,20 +28,23 @@ RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation.
 | 08 Nov 2017 | [What is money?](knowledgebank/2017-11-08-what-is-money-43f12c6c.md) | [boe](https://www.bankofengland.co.uk/explainers/what-is-money) |
 | 26 May 2017 | [Why does money depend on trust?](knowledgebank/2017-05-25-why-does-money-depend-on-trust-27d6e461.md) | [boe](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust) |
 
-## News (5)
+## News (6)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 07 Dec 2026 | [FCA and Bank of England set out path to transform UK wholesale markets through tokenisation](news/2026-12-07-fca-and-bank-of-england-set-out-path-to-transform-uk-wholesa-421c3eb4.md) | [boe](https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation) |
 | 26 Nov 2026 | [Payments systems Memorandum of Understanding](news/2026-11-26-payments-systems-memorandum-of-understanding-d3ce94f0.md) | [boe](https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding) |
 | 13 Nov 2026 | [The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC](news/2026-11-13-the-bank-of-england-the-monetary-authority-of-singapore-and-0b2d3ec2.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release) |
 | 04 Nov 2026 | [Summary of the RTGS CHAPS Industry Forum - 13 October 2026](news/2026-11-04-summary-of-the-rtgs-chaps-industry-forum-13-october-2026-228dcaec.md) | [boe](https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026) |
 | 29 Oct 2026 | [Bank of England sets out approach to tokenised collateral in central clearing](news/2026-10-29-bank-of-england-sets-out-approach-to-tokenised-collateral-in-04c7c0f2.md) | [boe](https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing) |
 | 27 Aug 2026 | [Delay to the November 2026 RTGS standards release](news/2026-08-27-delay-to-the-november-2026-rtgs-standards-release-dae90b51.md) | [boe](https://www.bankofengland.co.uk/news/2026/august/delay-to-the-november-2026-rtgs-standards-release) |
 
-## Publications (5)
+## Publications (7)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 07 Dec 2026 | [A pathway to the UK’s future settlement regime](publications/2026-12-07-a-pathway-to-the-uk-s-future-settlement-regime-89f096d6.md) | [boe](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime) |
+| 01 Dec 2026 | [RTGS and CHAPS annual update 2026](publications/2026-12-01-rtgs-and-chaps-annual-update-2026-80efb048.md) | [boe](https://www.bankofengland.co.uk/report/2026/annual-update-2026) |
 | 13 Nov 2026 | [Project Meridian FX APAC: Technical Report](publications/2026-11-13-project-meridian-fx-apac-technical-report-8a3a5c4c.md) | [boe](https://www.bankofengland.co.uk/payments/payments-innovation/wholesale-experiments-programme/project-meridian-fx-apac-technical-report) |
 | 13 Nov 2026 | [Project Meridian FX APAC: Policy Report](publications/2026-11-13-project-meridian-fx-apac-policy-report-df799c5e.md) | [boe](https://www.bankofengland.co.uk/payments/payments-innovation/wholesale-experiments-programme/project-meridian-fx-apac-policy-report) |
 | 13 Nov 2026 | [Project Meridian FX APAC: Executive summary and introduction](publications/2026-11-13-project-meridian-fx-apac-executive-summary-and-introduction-e34407fb.md) | [boe](https://www.bankofengland.co.uk/payments/payments-innovation/wholesale-experiments-programme/project-meridian-fx-apac-executive-summary-and-introduction) |

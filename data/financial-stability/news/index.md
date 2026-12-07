@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 04 Dec 2026 | [Nathanaël Benjamin reappointed to the Financial Policy Committee](2026-12-04-nathana-l-benjamin-reappointed-to-the-financial-policy-commi-a22ec140.md) | [boe](https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee) |
 | 26 Nov 2026 | [Financial Policy Committee Record – November 2026](2026-11-26-financial-policy-committee-record-november-2026-6e0c02cb.md) | [boe](https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026) |
 | 24 Nov 2026 | [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](2026-11-24-daniel-e-pinto-appointed-to-the-bank-of-england-s-financial-c7150787.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) |
 | 24 Nov 2026 | [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](2026-11-24-daniel-e-pinto-appointed-to-the-bank-of-england-s-financial-7b095f26.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) |

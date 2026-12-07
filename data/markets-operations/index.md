@@ -2,7 +2,7 @@
 
 Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekly Report.
 
-**43 items** across 4 content types.
+**46 items** across 4 content types.
 
 
 ## News (11)
@@ -21,10 +21,11 @@ Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekl
 | 15 Sep 2026 | [Minutes of the Securities Lending Committee meeting – March 2026](news/2026-09-15-minutes-of-the-securities-lending-committee-meeting-march-20-10664aca.md) | [boe](https://www.bankofengland.co.uk/minutes/2026/march/minutes-of-the-securities-lending-committee-meeting-march-2026) |
 | 11 Aug 2026 | [Results of the Semi-Annual FX Turnover Surveys in April 2026](news/2026-08-11-results-of-the-semi-annual-fx-turnover-surveys-in-april-2026-8f15acf8.md) | [boe](https://www.bankofengland.co.uk/markets/london-foreign-exchange-joint-standing-committee/results-of-the-semi-annual-fx-turnover-survey-april-2026) |
 
-## Publications (21)
+## Publications (22)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 03 Dec 2026 | [Bank of England Weekly Report 2 December 2026](publications/2026-12-03-bank-of-england-weekly-report-2-december-2026-76f715c8.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026) |
 | 26 Nov 2026 | [Bank of England Weekly Report 25 November 2026](publications/2026-11-26-bank-of-england-weekly-report-25-november-2026-816a7258.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) |
 | 26 Nov 2026 | [Bank of England Weekly Report 25 November 2026](publications/2026-11-26-bank-of-england-weekly-report-25-november-2026-dcec2d63.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) |
 | 19 Nov 2026 | [Bank of England Weekly Report 18 November 2026](publications/2026-11-19-bank-of-england-weekly-report-18-november-2026-520c4cca.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026) |
@@ -47,17 +48,19 @@ Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekl
 | 28 Aug 2026 | [A welfare analysis of the central bank balance sheet](publications/2026-08-28-a-welfare-analysis-of-the-central-bank-balance-sheet-08b81526.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/a-welfare-analysis-of-the-central-bank-balance-sheet) |
 | 27 Aug 2026 | [Bank of England Weekly Report 26 August 2026](publications/2026-08-27-bank-of-england-weekly-report-26-august-2026-bbf96c45.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/26-august-2026) |
 
-## Speeches (2)
+## Speeches (3)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 07 Dec 2026 | [Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey](speeches/2026-12-07-modernising-uk-financial-markets-from-experimentation-to-ado-d559dfe2.md) | [boe](https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg) |
 | 30 Nov 2026 | [Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar](speeches/2026-11-30-money-markets-matter-a-bond-market-perspective-speech-by-mat-a04e7ee4.md) | [boe](https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum) |
 | 19 May 2026 | [Modernising money and markets − speech by Sarah Breeden](speeches/2026-05-19-modernising-money-and-markets-speech-by-sarah-breeden-65e01ffe.md) | [boe](https://www.bankofengland.co.uk/speech/2026/may/sarah-breeden-speech-at-city-week-the-future-of-money-in-a-digital-world) |
 
-## Statistics (9)
+## Statistics (10)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 03 Dec 2026 | [UK International Reserves - November 2026](statistics/2026-12-03-uk-international-reserves-november-2026-c2a61de1.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/november-2026) |
 | 04 Nov 2026 | [UK International Reserves - October 2026](statistics/2026-11-04-uk-international-reserves-october-2026-9c520700.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/october-2026) |
 | 05 Oct 2026 | [UK International Reserves - September 2026](statistics/2026-10-05-uk-international-reserves-september-2026-2c8725cc.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/september-2026) |
 | 03 Sep 2026 | [UK International Reserves - August 2026](statistics/2026-09-03-uk-international-reserves-august-2026-44e946ea.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/august-2026) |

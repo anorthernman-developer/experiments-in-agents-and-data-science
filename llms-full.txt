@@ -1,6 +1,6 @@
 # Bank of England RSS Taxonomy (Experiments in Agents and Data Science)
 
-> An unofficial, agent-maintained index of everything published through the Bank of England's public RSS feeds (news, speeches, publications, statistics, PRA publications, events, explainers and Bank Insights), organised into a subject taxonomy and refreshed weekly. 430 items; last updated 2026-11-30. Not affiliated with the Bank of England; all content and links belong to the Bank.
+> An unofficial, agent-maintained index of everything published through the Bank of England's public RSS feeds (news, speeches, publications, statistics, PRA publications, events, explainers and Bank Insights), organised into a subject taxonomy and refreshed weekly. 451 items; last updated 2026-12-07. Not affiliated with the Bank of England; all content and links belong to the Bank.
 
 Each entry links to the original page on bankofengland.co.uk. Themes are assigned by transparent keyword rules (see scripts/taxonomy.py). Machine-readable data: data/items.json and data/items.csv.
 
@@ -34,6 +34,33 @@ Bank Rate, the MPC, inflation, the Monetary Policy Report, the Agents and the As
 - Feeds: events
 
 A joint workshop bringing together academics and policymakers to discuss contemporary and future challenges in monetary policy and central banking. The event will showcase cutting-edge theoretical and empirical research and provide an opportunity for engagement between researchers and practitioners.
+
+### Bank of England to hear the views of people in Derbyshire about the cost of living
+
+- URL: https://www.bankofengland.co.uk/events/2027/february/boe-to-hear-views-of-people-in-derbyshire-about-the-cost-of-living
+- Published: 07 December 2026 11:08 (UK time)
+- Content type: Events
+- Feeds: events
+
+The Bank of England plans to hear from local people in Derbyshire about the impact of the cost of living on their finances, as part of our Citizens’ Forum Programme which has been running across the UK since 2018.
+
+### Dire straits: maritime oil supply shocks and inflation
+
+- URL: https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation
+- Published: 04 December 2026 14:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.
+
+### Monthly Decision Maker Panel data - November 2026
+
+- URL: https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026
+- Published: 04 December 2026 09:30 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+The Decision Maker Panel (DMP) is a survey of Chief Financial Officers from small, medium and large UK businesses. We use it to monitor developments in the economy and to track businesses’ views.
 
 ### Effective interest rates - October 2026
 
@@ -859,6 +886,24 @@ We have specific legal responsibilities for setting policy – for interest rate
 
 The FPC, systemic risk, stress testing, resolution and financial resilience.
 
+### Nathanaël Benjamin reappointed to the Financial Policy Committee
+
+- URL: https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee
+- Published: 04 December 2026 12:00 (UK time)
+- Content type: News
+- Feeds: news
+
+Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.
+
+### It’s getting hot in here: climate-related risks to financial stability
+
+- URL: https://www.bankofengland.co.uk/bank-insights/2026/its-getting-hot-in-here-climate-related-risks-to-financial-stability
+- Published: 04 December 2026 12:00 (UK time)
+- Content type: Bank Insights
+- Feeds: bank-insights
+
+Climate change affects our planet, our economy, and our financial system. But what does climate change mean for UK financial stability?
+
 ### Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework
 
 - URL: https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework
@@ -1152,6 +1197,24 @@ There is more work to be done, but the global financial system is safe, simpler 
 
 PRA rules and supervision of banks, building societies, credit unions and insurers.
 
+### PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement
+- Published: 01 December 2026 10:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+Policy statement 22/26
+
+### PRA Regulatory Digest – November 2026
+
+- URL: https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november
+- Published: 01 December 2026 10:00 (UK time)
+- Content type: Prudential Regulation (PRA)
+- Feeds: prudential-regulation-publications
+
+The PRA Regulatory Digest is for people working in the UK financial services industry and highlights key regulatory news and publications delivered for the month.
+
 ### 2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)
 
 - URL: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis
@@ -1244,7 +1307,7 @@ Consultation paper 16/26
 
 ### Eleventh edition of the Regulatory Initiatives Grid
 
-- URL: https://www.bankofengland.co.uk/report/tenth-edition-of-the-regulatory-initiatives-grid
+- URL: https://www.bankofengland.co.uk/report/regulatory-initiatives-grid
 - Published: 17 November 2026 07:00 (UK time)
 - Content type: Publications
 - Feeds: publications
@@ -2003,6 +2066,15 @@ We want to keep the financial system stable and individual firms safe
 
 Artificial intelligence, cyber resilience, data and technology.
 
+### Artificial Intelligence Consortium Report 2026
+
+- URL: https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026
+- Published: 03 December 2026 10:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+This report presents key insights developed by Consortium members through workshops on explainability and transparency within generative AI, emerging AI edge cases, concentration risk, and potential system-wide implications of AI adoption in financial services.
+
 ### Data and analytics transformation at the Bank of England to enable, equip and empower − speech by Ben Martin
 
 - URL: https://www.bankofengland.co.uk/speech/2026/november/ben-martin-speech-at-data-ai-conference-europe-2026
@@ -2097,6 +2169,33 @@ Cyber-attacks are becoming more frequent and advanced. Here's what you need to k
 ## Payments and Digital Money
 
 RTGS/CHAPS, payments innovation, digital pound, stablecoins and tokenisation.
+
+### FCA and Bank of England set out path to transform UK wholesale markets through tokenisation
+
+- URL: https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation
+- Published: 07 December 2026 08:30 (UK time)
+- Content type: News
+- Feeds: news
+
+FCA and Bank of England set out path to transform UK wholesale markets through tokenisation
+
+### A pathway to the UK’s future settlement regime
+
+- URL: https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime
+- Published: 07 December 2026 08:30 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+A timeline from the DSS to a future permanent, technology-neutral settlement regime.
+
+### RTGS and CHAPS annual update 2026
+
+- URL: https://www.bankofengland.co.uk/report/2026/annual-update-2026
+- Published: 01 December 2026 11:35 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+We are publishing this annual update for RTGS and CHAPS as an important part of our commitment to transparency and accountability.
 
 ### Payments systems Memorandum of Understanding
 
@@ -2345,6 +2444,33 @@ In the past you could exchange banknotes for gold. Today the value of money come
 ## Markets and Operations
 
 Sterling markets, the Bank's balance sheet, reserves, SONIA, gilts and the Weekly Report.
+
+### Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey
+
+- URL: https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg
+- Published: 07 December 2026 09:15 (UK time)
+- Content type: Speeches
+- Feeds: speeches
+
+Given at UK Policy Series: The Roadmap to Tokenised Markets
+
+### Bank of England Weekly Report 2 December 2026
+
+- URL: https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026
+- Published: 03 December 2026 15:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.
+
+### UK International Reserves - November 2026
+
+- URL: https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/november-2026
+- Published: 03 December 2026 09:30 (UK time)
+- Content type: Statistics
+- Feeds: statistics
+
+The Bank of England manages the UK’s official reserves on behalf of the Government. We publish data on UK holdings of international reserves and foreign currency liquidity once a month.
 
 ### Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar
 
@@ -2847,6 +2973,24 @@ We help the UK to manage the risks that climate change brings and we support its
 
 Official statistics, surveys and data releases.
 
+### External business of Monetary Financial Institutions operating in the UK - 2026 Q3
+
+- URL: https://www.bankofengland.co.uk/statistics/external-business-uk-mfi/2026/2026-q3
+- Published: 04 December 2026 09:30 (UK time)
+- Content type: Statistics
+- Feeds: statistics
+
+This statistical release covers claims on and liabilities to other countries by UK-resident banks and building societies (monetary financial institutions).
+
+### Statistical Notice 2026/10 - Confidentiality Permission Review 2027
+
+- URL: https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10
+- Published: 01 December 2026 13:17 (UK time)
+- Content type: News
+- Feeds: news
+
+Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder
+
 ### Money and Credit - October 2026
 
 - URL: https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026
@@ -3158,6 +3302,42 @@ Our monthly Money and Credit statistical release is made up of three parts: broa
 
 Staff working papers, Bank Insights, technical papers and economic research.
 
+### ECONDAT 2027 spring meeting: Economics with nontraditional data and analytical tools
+
+- URL: https://www.bankofengland.co.uk/events/2027/may/econdat-spring-2027-economics-with-nontraditional-data-and-analytical-tools
+- Published: 17 May 2027 10:27 (UK time)
+- Content type: Events
+- Feeds: events
+
+Call for papers
+
+### Estimating second-round effects in the UK with the Bernanke-Blanchard model
+
+- URL: https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model
+- Published: 04 December 2026 14:01 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and foster continued model development.
+
+### Forecasting macroeconomic risks in the UK
+
+- URL: https://www.bankofengland.co.uk/macro-technical-paper/2026/forecasting-macroeconomic-risks-in-the-uk
+- Published: 04 December 2026 14:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and foster continued model development.
+
+### Bank of England submission to the Treasury Committee Inquiry:
+
+- URL: https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry
+- Published: 02 December 2026 00:00 (UK time)
+- Content type: Publications
+- Feeds: publications
+
+Bank of England monetary policy independence at 30: still fit for purpose?
+
 ### The impact of default waterfall positioning on pro-rata second skin-in-the-game requirements for central counterparties
 
 - URL: https://www.bankofengland.co.uk/paper/2026/the-impact-of-default-waterfall-positioning-on-pro-rata-second-ssitg-requirements-for-ccp
@@ -3169,7 +3349,7 @@ Technical note
 
 ### The Bank of England’s approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs: Policy statement
 
-- URL: https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps
+- URL: https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps-ps
 - Published: 16 November 2026 11:00 (UK time)
 - Content type: Publications
 - Feeds: publications
@@ -3178,7 +3358,7 @@ Policy statement
 
 ### The Bank of England’s approach to rule permissions and waivers: Policy statement
 
-- URL: https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-rule-permissions-and-waivers
+- URL: https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-rule-permissions-and-waivers-ps
 - Published: 16 November 2026 11:00 (UK time)
 - Content type: Publications
 - Feeds: publications
@@ -3187,7 +3367,7 @@ Policy statement
 
 ### Statement of policy: The Bank of England’s approach to rule permissions and waivers
 
-- URL: https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-rule-permissions-and-waivers
+- URL: https://www.bankofengland.co.uk/paper/2026/sop/statement-of-policy-the-boes-approach-to-rule-permissions-waivers
 - Published: 16 November 2026 11:00 (UK time)
 - Content type: Publications
 - Feeds: publications
@@ -3196,7 +3376,7 @@ Statement of policy
 
 ### Statement of Policy: The Bank of England's approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs
 
-- URL: https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps
+- URL: https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps
 - Published: 16 November 2026 11:00 (UK time)
 - Content type: Publications
 - Feeds: publications
@@ -3358,7 +3538,7 @@ The Bank of England, the Banque de France, the IMF, the Banca d’Italia and the
 
 ### Who finances UK business?
 
-- URL: https://www.bankofengland.co.uk/bank-insights/2026/financing-growth-how-the-uks-business-finance-system-has-evolved
+- URL: https://www.bankofengland.co.uk/bank-insights/2026/who-finances-uk-business
 - Published: 24 September 2026 12:00 (UK time)
 - Content type: Bank Insights
 - Feeds: bank-insights
@@ -3717,10 +3897,10 @@ UK drivers spend 127 hours stuck in traffic each year.
 
 The Bank as an institution: Court, appointments, annual reports, careers and history.
 
-### Treasury Select Committee on the Work of the Prudential Regulation Authority
+### Treasury Select Committee on the Work of the Prudential Regulation Authority (9.45am)
 
 - URL: https://www.bankofengland.co.uk/events/2026/december/tsc-hearing
-- Published: 30 November 2026 15:32 (UK time)
+- Published: 01 December 2026 09:45 (UK time)
 - Content type: Events
 - Feeds: events
 
@@ -3865,6 +4045,15 @@ We make an appearance in literature as a setting, an institution and even a char
 ## General
 
 Items that do not match a more specific theme.
+
+### Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden
+
+- URL: https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference
+- Published: 01 December 2026 13:00 (UK time)
+- Content type: Speeches
+- Feeds: speeches
+
+Given at the Society of Professional Economists Annual Conference
 
 ### Bank of England statement: Bank Sepah International Plc
 

@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 03 Dec 2026 | [Bank of England Weekly Report 2 December 2026](2026-12-03-bank-of-england-weekly-report-2-december-2026-76f715c8.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026) |
 | 26 Nov 2026 | [Bank of England Weekly Report 25 November 2026](2026-11-26-bank-of-england-weekly-report-25-november-2026-816a7258.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) |
 | 26 Nov 2026 | [Bank of England Weekly Report 25 November 2026](2026-11-26-bank-of-england-weekly-report-25-november-2026-dcec2d63.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) |
 | 19 Nov 2026 | [Bank of England Weekly Report 18 November 2026](2026-11-19-bank-of-england-weekly-report-18-november-2026-520c4cca.md) | [boe](https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026) |

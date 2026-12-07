@@ -2,7 +2,7 @@
 
 Artificial intelligence, cyber resilience, data and technology.
 
-**10 items** across 5 content types.
+**11 items** across 5 content types.
 
 
 ## Bank Insights (2)
@@ -26,10 +26,11 @@ Artificial intelligence, cyber resilience, data and technology.
 | 05 Aug 2026 | [Artificial Intelligence Consortium minutes – June 2026](news/2026-08-05-artificial-intelligence-consortium-minutes-june-2026-4979e8c7.md) | [boe](https://www.bankofengland.co.uk/minutes/2026/june/ai-consortium-minutes-3-june-2026) |
 | 23 Jul 2026 | [Letter from the Governor to the Daily Mail](news/2026-07-23-letter-from-the-governor-to-the-daily-mail-84b38d4e.md) | [boe](https://www.bankofengland.co.uk/letter/2026/letter-from-the-governor-to-the-daily-mail) |
 
-## Publications (2)
+## Publications (3)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 03 Dec 2026 | [Artificial Intelligence Consortium Report 2026](publications/2026-12-03-artificial-intelligence-consortium-report-2026-d3a9a07d.md) | [boe](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026) |
 | 26 Oct 2026 | [Artificial intelligence in UK financial services - 2026](publications/2026-10-26-artificial-intelligence-in-uk-financial-services-2026-52f2bc71.md) | [boe](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026) |
 | 02 Sep 2026 | [Frontier AI: Harness engineering](publications/2026-09-02-frontier-ai-harness-engineering-fb96bc59.md) | [boe](https://www.bankofengland.co.uk/research/fintech/frontier-ai-information-sharing-forum/frontier-ai-harness-engineering) |
 

@@ -2,7 +2,7 @@
 
 PRA rules and supervision of banks, building societies, credit unions and insurers.
 
-**94 items** across 8 content types.
+**96 items** across 8 content types.
 
 
 ## Bank Insights (1)
@@ -44,10 +44,12 @@ PRA rules and supervision of banks, building societies, credit unions and insure
 | 20 Jul 2026 | [PRA fines HDI Global SE £4,165,000 for inaccurate reporting of FSCS Liabilities and FSCS Fee Tariff data](news/2026-07-20-pra-fines-hdi-global-se-4-165-000-for-inaccurate-reporting-o-e026f16a.md) | [boe](https://www.bankofengland.co.uk/news/2026/july/pra-fines-hdi-global-se-4165000-for-inaccurate-reporting) |
 | 14 Jul 2026 | [PRA and FCA propose new captive insurance regime to drive UK growth and competitiveness](news/2026-07-14-pra-and-fca-propose-new-captive-insurance-regime-to-drive-uk-879f9d84.md) | [boe](https://www.bankofengland.co.uk/news/2026/july/pra-and-fca-propose-new-captive-insurance-regime-to-drive-uk-growth-and-competitiveness) |
 
-## Prudential Regulation (PRA) (60)
+## Prudential Regulation (PRA) (62)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 01 Dec 2026 | [PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations](prudential-regulation-publications/2026-12-01-ps22-26-solvency-uk-own-funds-updates-and-fixes-to-rules-and-573153b4.md) | [boe](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement) |
+| 01 Dec 2026 | [PRA Regulatory Digest – November 2026](prudential-regulation-publications/2026-12-01-pra-regulatory-digest-november-2026-bcfc2ad3.md) | [boe](https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november) |
 | 27 Nov 2026 | [2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)](prudential-regulation-publications/2026-11-27-2026-list-of-uk-headquartered-global-systemically-important-21e144fa.md) | [boe](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis) |
 | 27 Nov 2026 | [2026 Other Systemically Important Institutions (O-SIIs) buffer rates](prudential-regulation-publications/2026-11-27-2026-other-systemically-important-institutions-o-siis-buffer-246b66c9.md) | [boe](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies) |
 | 25 Nov 2026 | [PS21/26 – Reforms to securitisation requirements](prudential-regulation-publications/2026-11-25-ps21-26-reforms-to-securitisation-requirements-d44f526c.md) | [boe](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/reforms-to-securitisation-requirements-policy-statement) |
@@ -113,7 +115,7 @@ PRA rules and supervision of banks, building societies, credit unions and insure
 
 | Date (UK) | Title | Source |
 |---|---|---|
-| 17 Nov 2026 | [Eleventh edition of the Regulatory Initiatives Grid](publications/2026-11-17-eleventh-edition-of-the-regulatory-initiatives-grid-c6afc131.md) | [boe](https://www.bankofengland.co.uk/report/tenth-edition-of-the-regulatory-initiatives-grid) |
+| 17 Nov 2026 | [Eleventh edition of the Regulatory Initiatives Grid](publications/2026-11-17-eleventh-edition-of-the-regulatory-initiatives-grid-c6afc131.md) | [boe](https://www.bankofengland.co.uk/report/regulatory-initiatives-grid) |
 | 22 Sep 2026 | [The Bank of England’s fees regime for recognised payment systems and specified service providers supervision 2026/27](publications/2026-09-22-the-bank-of-england-s-fees-regime-for-recognised-payment-sys-7b8df66b.md) | [boe](https://www.bankofengland.co.uk/paper/2026/cp/the-boes-fees-regime-for-recognised-payment-systems-and-ssps-supervision-2026-27) |
 
 ## Speeches (6)

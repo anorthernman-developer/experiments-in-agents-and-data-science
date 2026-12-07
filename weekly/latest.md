@@ -1,63 +1,63 @@
-# Bank of England: what's new, week to Monday 30 November 2026
+# Bank of England: what's new, week to Monday 07 December 2026
 
-Window: 23 Nov to 30 Nov 2026 (UK time). 26 items published in the window; 25 items newly added to the archive in the window; archive now holds 430 items.
+Window: 30 Nov to 07 Dec 2026 (UK time). 23 items published in the window; 21 items newly added to the archive in the window; archive now holds 451 items.
 
-**At a glance:** Financial Stability 7, Prudential Regulation 6, Statistics and Data 4, Markets and Operations 3, Monetary Policy 2, Economy and Society 2, General 1, Payments and Digital Money 1.
+**At a glance:** Markets and Operations 4, Payments and Digital Money 3, Research and Analysis 3, Monetary Policy 3, Statistics and Data 3, Financial Stability 2, General 2, Prudential Regulation 2, Technology and AI 1.
 
 
-## Monetary Policy (2)
+## Monetary Policy (3)
 
+- **Fri 04 Dec**: [Dire straits: maritime oil supply shocks and inflation](https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation) _(Publications)_
+- **Fri 04 Dec**: [Monthly Decision Maker Panel data - November 2026](https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026) _(Publications)_
 - **Mon 30 Nov**: [Effective interest rates - October 2026](https://www.bankofengland.co.uk/statistics/effective-interest-rates/2026/october-2026) _(Statistics)_
-- **Fri 27 Nov**: [Government bond issuance surprises and the term structure of interest rates in the UK](https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk) _(Publications)_
 
-## Financial Stability (7)
+## Financial Stability (2)
 
-- **Thu 26 Nov**: [Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework](https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework) _(Publications)_
-- **Thu 26 Nov**: [Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework](https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework) _(Publications)_
-- **Thu 26 Nov**: [Financial Stability Report - November 2026](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026) _(Publications)_
-- **Thu 26 Nov**: [Financial Policy Committee Record – November 2026](https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026) _(News)_
-- **Tue 24 Nov**: [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) _(News)_
-- **Tue 24 Nov**: [Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee](https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc) _(News)_
-- **Mon 23 Nov**: [General insurance stress test highlights value of rehearsing crisis response and recovery](https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery) _(News)_
+- **Fri 04 Dec**: [Nathanaël Benjamin reappointed to the Financial Policy Committee](https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee) _(News)_
+- **Fri 04 Dec**: [It’s getting hot in here: climate-related risks to financial stability](https://www.bankofengland.co.uk/bank-insights/2026/its-getting-hot-in-here-climate-related-risks-to-financial-stability) _(Bank Insights)_
 
-## Prudential Regulation (6)
+## Prudential Regulation (2)
 
-- **Fri 27 Nov**: [2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis) _(Prudential Regulation (PRA))_
-- **Fri 27 Nov**: [2026 Other Systemically Important Institutions (O-SIIs) buffer rates](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies) _(Prudential Regulation (PRA))_
-- **Wed 25 Nov**: [PS21/26 – Reforms to securitisation requirements](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/reforms-to-securitisation-requirements-policy-statement) _(Prudential Regulation (PRA))_
-- **Tue 24 Nov**: [Prudential Regulation Authority's statement on IFRS 18 and FINREP reporting](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/pra-statement-on-ifrs-18-and-finrep-reporting) _(Prudential Regulation (PRA))_
-- **Tue 24 Nov**: [DP3/26 – Critical third parties: regulatory fees and cost recovery](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/critical-third-parties-regulatory-fees-and-cost-recovery) _(Prudential Regulation (PRA))_
-- **Mon 23 Nov**: [Dynamic General Insurance Stress Test (DyGIST): 2026 results](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/dygist-2026) _(Prudential Regulation (PRA))_
+- **Tue 01 Dec**: [PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement) _(Prudential Regulation (PRA))_
+- **Tue 01 Dec**: [PRA Regulatory Digest – November 2026](https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november) _(Prudential Regulation (PRA))_
 
-## Payments and Digital Money (1)
+## Technology and AI (1)
 
-- **Thu 26 Nov**: [Payments systems Memorandum of Understanding](https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding) _(News)_
+- **Thu 03 Dec**: [Artificial Intelligence Consortium Report 2026](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026) _(Publications)_
 
-## Markets and Operations (3)
+## Payments and Digital Money (3)
 
+- **Mon 07 Dec**: [FCA and Bank of England set out path to transform UK wholesale markets through tokenisation](https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation) _(News)_
+- **Mon 07 Dec**: [A pathway to the UK’s future settlement regime](https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime) _(Publications)_
+- **Tue 01 Dec**: [RTGS and CHAPS annual update 2026](https://www.bankofengland.co.uk/report/2026/annual-update-2026) _(Publications)_
+
+## Markets and Operations (4)
+
+- **Mon 07 Dec**: [Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey](https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg) _(Speeches)_
+- **Thu 03 Dec**: [Bank of England Weekly Report 2 December 2026](https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026) _(Publications)_
+- **Thu 03 Dec**: [UK International Reserves - November 2026](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/november-2026) _(Statistics)_
 - **Mon 30 Nov**: [Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar](https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum) _(Speeches)_
-- **Thu 26 Nov**: [Bank of England Weekly Report 25 November 2026](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) _(Publications)_
-- **Thu 26 Nov**: [Bank of England Weekly Report 25 November 2026](https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026) _(Publications)_
 
-## Statistics and Data (4)
+## Statistics and Data (3)
 
+- **Fri 04 Dec**: [External business of Monetary Financial Institutions operating in the UK - 2026 Q3](https://www.bankofengland.co.uk/statistics/external-business-uk-mfi/2026/2026-q3) _(Statistics)_
+- **Tue 01 Dec**: [Statistical Notice 2026/10 - Confidentiality Permission Review 2027](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10) _(News)_
 - **Mon 30 Nov**: [Money and Credit - October 2026](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026) _(Statistics)_
-- **Thu 26 Nov**: [Statistical Notice 2026/09 - Update to the classification of accounts guide](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) _(News)_
-- **Thu 26 Nov**: [Statistical Notice 2026/09 - Update to the classification of accounts guide](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) _(News)_
-- **Thu 26 Nov**: [Capital Issuance - October 2026](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/october-2026) _(Statistics)_
 
-## Economy and Society (2)
+## Research and Analysis (3)
 
-- **Wed 25 Nov**: [Regulators implement growth-friendly securitisation reforms](https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms) _(News)_
-- **Wed 25 Nov**: [Regulators implement growth-friendly securitisation reforms](https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms) _(News)_
+- **Fri 04 Dec**: [Estimating second-round effects in the UK with the Bernanke-Blanchard model](https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model) _(Publications)_
+- **Fri 04 Dec**: [Forecasting macroeconomic risks in the UK](https://www.bankofengland.co.uk/macro-technical-paper/2026/forecasting-macroeconomic-risks-in-the-uk) _(Publications)_
+- **Wed 02 Dec**: [Bank of England submission to the Treasury Committee Inquiry:](https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry) _(Publications)_
 
-## General (1)
+## General (2)
 
+- **Tue 01 Dec**: [Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden](https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference) _(Speeches)_
 - **Mon 30 Nov**: [Bank of England statement: Bank Sepah International Plc](https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc) _(News)_
 
 ## Coming up (next four weeks)
 
-- **Mon 30 Nov 2026**: [Treasury Select Committee on the Work of the Prudential Regulation Authority](https://www.bankofengland.co.uk/events/2026/december/tsc-hearing)
+- **Mon 07 Dec 2026**: [Bank of England to hear the views of people in Derbyshire about the cost of living](https://www.bankofengland.co.uk/events/2027/february/boe-to-hear-views-of-people-in-derbyshire-about-the-cost-of-living)
 
 ---
 _Generated automatically by `scripts/build.py` from the public Bank of England RSS feeds. Unofficial; not affiliated with the Bank of England._

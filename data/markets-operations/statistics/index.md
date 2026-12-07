@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 03 Dec 2026 | [UK International Reserves - November 2026](2026-12-03-uk-international-reserves-november-2026-c2a61de1.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/november-2026) |
 | 04 Nov 2026 | [UK International Reserves - October 2026](2026-11-04-uk-international-reserves-october-2026-9c520700.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/october-2026) |
 | 05 Oct 2026 | [UK International Reserves - September 2026](2026-10-05-uk-international-reserves-september-2026-2c8725cc.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/september-2026) |
 | 03 Sep 2026 | [UK International Reserves - August 2026](2026-09-03-uk-international-reserves-august-2026-44e946ea.md) | [boe](https://www.bankofengland.co.uk/statistics/uk-international-reserves/2026/august-2026) |

@@ -2,13 +2,14 @@
 
 Official statistics, surveys and data releases.
 
-**34 items** across 3 content types.
+**36 items** across 3 content types.
 
 
-## News (4)
+## News (5)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 01 Dec 2026 | [Statistical Notice 2026/10 - Confidentiality Permission Review 2027](news/2026-12-01-statistical-notice-2026-10-confidentiality-permission-review-573785e3.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10) |
 | 26 Nov 2026 | [Statistical Notice 2026/09 - Update to the classification of accounts guide](news/2026-11-26-statistical-notice-2026-09-update-to-the-classification-of-a-68202ad9.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) |
 | 26 Nov 2026 | [Statistical Notice 2026/09 - Update to the classification of accounts guide](news/2026-11-26-statistical-notice-2026-09-update-to-the-classification-of-a-2c78caaa.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) |
 | 15 Sep 2026 | [Statistical Notice 2026/08 - Changes to the criteria for monthly form BT reporting](news/2026-09-15-statistical-notice-2026-08-changes-to-the-criteria-for-month-011fe8c0.md) | [boe](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-08) |
@@ -21,10 +22,11 @@ Official statistics, surveys and data releases.
 | 08 Oct 2026 | [Credit Conditions Survey - 2026 Q3](publications/2026-10-08-credit-conditions-survey-2026-q3-1442d6ef.md) | [boe](https://www.bankofengland.co.uk/credit-conditions-survey/2026/2026-q3) |
 | 08 Oct 2026 | [Bank Liabilities Survey - 2026 Q3](publications/2026-10-08-bank-liabilities-survey-2026-q3-42d6a2fa.md) | [boe](https://www.bankofengland.co.uk/bank-liabilities-survey/2026/2026-q3) |
 
-## Statistics (28)
+## Statistics (29)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 04 Dec 2026 | [External business of Monetary Financial Institutions operating in the UK - 2026 Q3](statistics/2026-12-04-external-business-of-monetary-financial-institutions-operati-65008e30.md) | [boe](https://www.bankofengland.co.uk/statistics/external-business-uk-mfi/2026/2026-q3) |
 | 30 Nov 2026 | [Money and Credit - October 2026](statistics/2026-11-30-money-and-credit-october-2026-4ba122eb.md) | [boe](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026) |
 | 26 Nov 2026 | [Capital Issuance - October 2026](statistics/2026-11-26-capital-issuance-october-2026-254c7cc1.md) | [boe](https://www.bankofengland.co.uk/statistics/capital-issuance/2026/october-2026) |
 | 29 Oct 2026 | [Money and Credit - September 2026](statistics/2026-10-29-money-and-credit-september-2026-320330b7.md) | [boe](https://www.bankofengland.co.uk/statistics/money-and-credit/2026/september-2026) |

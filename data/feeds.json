@@ -1,13 +1,13 @@
 {
   "index": "https://www.bankofengland.co.uk/rss",
-  "run_date": "2026-11-30",
+  "run_date": "2026-12-07",
   "feeds": [
     {
       "slug": "bank-insights",
       "label": "Bank Insights",
       "url": "https://www.bankofengland.co.uk/rss/bank-insights",
       "status": "ok",
-      "items": 28,
+      "items": 29,
       "error": null
     },
     {

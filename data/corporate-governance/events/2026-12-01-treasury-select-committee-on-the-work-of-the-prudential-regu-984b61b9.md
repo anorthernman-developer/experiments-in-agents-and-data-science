@@ -1,17 +1,17 @@
 ---
 id: "984b61b9-6952-4381-b7fa-866324c1a608"
-title: "Treasury Select Committee on the Work of the Prudential Regulation Authority"
+title: "Treasury Select Committee on the Work of the Prudential Regulation Authority (9.45am)"
 link: "https://www.bankofengland.co.uk/events/2026/december/tsc-hearing"
-published: "2026-11-30T15:32:23Z"
+published: "2026-12-01T09:45:00Z"
 theme: "corporate-governance"
 content_type: "events"
 feeds: ["events"]
 first_seen: "2026-11-30"
 ---
 
-# Treasury Select Committee on the Work of the Prudential Regulation Authority
+# Treasury Select Committee on the Work of the Prudential Regulation Authority (9.45am)
 
-- **Published:** 30 November 2026, 15:32 (UK time)
+- **Published:** 01 December 2026, 09:45 (UK time)
 - **Theme:** Corporate and Governance
 - **Content type:** Events
 - **Source:** [https://www.bankofengland.co.uk/events/2026/december/tsc-hearing](https://www.bankofengland.co.uk/events/2026/december/tsc-hearing)

@@ -2,6 +2,7 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 04 Dec 2026 | [It’s getting hot in here: climate-related risks to financial stability](2026-12-04-it-s-getting-hot-in-here-climate-related-risks-to-financial-c5b94eae.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/its-getting-hot-in-here-climate-related-risks-to-financial-stability) |
 | 22 Sep 2026 | [Finance, growth and productive investment: what is the FPC assessing in 2026?](2026-09-22-finance-growth-and-productive-investment-what-is-the-fpc-ass-205fd9c8.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/finance-growth-and-productive-investment-what-is-the-fpc-assessing-in-2026) |
 | 17 Jul 2026 | [Gilt edged resilience: strengthening liquidity provision in the repo market](2026-07-17-gilt-edged-resilience-strengthening-liquidity-provision-in-t-66d8b19d.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/gilt-edged-resilience-strengthening-liquidity-provision-in-the-repo-market) |
 | 09 Jul 2026 | [From Mayfair to the Caymans: mapping and quantifying non-bank default risk in UK markets](2026-07-09-from-mayfair-to-the-caymans-mapping-and-quantifying-non-bank-361e7651.md) | [boe](https://www.bankofengland.co.uk/bank-insights/2026/from-mayfair-to-the-caymans-mapping-quantifying-non-bank-default-risk-uk-markets) |

@@ -2,7 +2,7 @@
 
 Items that do not match a more specific theme.
 
-**10 items** across 3 content types.
+**11 items** across 3 content types.
 
 
 ## Events (2)
@@ -18,10 +18,11 @@ Items that do not match a more specific theme.
 |---|---|---|
 | 30 Nov 2026 | [Bank of England statement: Bank Sepah International Plc](news/2026-11-30-bank-of-england-statement-bank-sepah-international-plc-65964ce4.md) | [boe](https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc) |
 
-## Speeches (7)
+## Speeches (8)
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 01 Dec 2026 | [Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden](speeches/2026-12-01-sparks-catching-and-damp-squibs-where-could-we-be-really-wro-aa13dcfd.md) | [boe](https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference) |
 | 01 Oct 2026 | [A unique vantage point − speech by Nathanaël Benjamin](speeches/2026-10-01-a-unique-vantage-point-speech-by-nathana-l-benjamin-ce591824.md) | [boe](https://www.bankofengland.co.uk/speech/2026/october/nathanael-benjamin-speech-at-isda-derivatives-trading-and-treasury-forum) |
 | 03 Sep 2026 | [Homophones – Remarks by Huw Pill](speeches/2026-09-03-homophones-remarks-by-huw-pill-8b8fa286.md) | [boe](https://www.bankofengland.co.uk/speech/2026/september/remarks-at-the-edinburgh-chamber-of-commerce) |
 | 13 Jul 2026 | [Testing times require time for testing − speech by Ruth Smith](speeches/2026-07-13-testing-times-require-time-for-testing-speech-by-ruth-smith-ec30ff87.md) | [boe](https://www.bankofengland.co.uk/speech/2026/july/ruth-smith-speech-at-uk-finance) |

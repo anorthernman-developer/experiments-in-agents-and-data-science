@@ -2,6 +2,8 @@
 
 | Date (UK) | Title | Source |
 |---|---|---|
+| 04 Dec 2026 | [Dire straits: maritime oil supply shocks and inflation](2026-12-04-dire-straits-maritime-oil-supply-shocks-and-inflation-c06c9d1c.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation) |
+| 04 Dec 2026 | [Monthly Decision Maker Panel data - November 2026](2026-12-04-monthly-decision-maker-panel-data-november-2026-f7541960.md) | [boe](https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026) |
 | 27 Nov 2026 | [Government bond issuance surprises and the term structure of interest rates in the UK](2026-11-27-government-bond-issuance-surprises-and-the-term-structure-of-f2c3326e.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk) |
 | 20 Nov 2026 | [When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness](2026-11-20-when-vacancies-become-cheap-vacancy-posting-costs-and-equili-bcd4fecc.md) | [boe](https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness) |
 | 10 Nov 2026 | [Asset Purchase Facility Quarterly Report - 2026 Q3](2026-11-10-asset-purchase-facility-quarterly-report-2026-q3-2be835a6.md) | [boe](https://www.bankofengland.co.uk/asset-purchase-facility/2026/2026-q3) |
